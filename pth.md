@@ -1,5 +1,5 @@
 import site;site.getsitepackages()
 
-#mypth.pth
+# mypth.pth
 
 /home/cb/Downloads/
